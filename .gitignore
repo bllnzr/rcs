@@ -1,0 +1,15 @@
+# MATLAB / Simulink
+*.slx.autosave
+*.slx.original
+*.slxc
+*.asv
+*.mex*
+slprj/
+*_grt_rtw/
+*_ert_rtw/
+codegen/
+__pycache__/
+.pytest_cache/
+# Built 3D demo is distributed as a GitHub Release asset
+demo/build/
+*.exe
