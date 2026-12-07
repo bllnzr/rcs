@@ -1,5 +1,7 @@
 # How the Regenerative Clutch System works
 
+The RCS is designed to keep the engine in its **optimum efficiency zone under all driving loads**, to **minimise powertrain parasitic drag**, and to do both in a **compact** package. The clutch is where it achieves this: it absorbs the mismatch between engine output and road demand, storing the surplus and supplying the shortfall electrically.
+
 The RCS replaces a friction clutch with an electromagnetic coupling between two rotating parts:
 
 - the **winding**, connected to the engine **crankshaft**;

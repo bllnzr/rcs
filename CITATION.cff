@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use these simulations, please cite them."
-title: "Regenerative Clutch System (RCS): Simulink models, results and 3D demonstrator"
+title: "Regenerative Clutch System (RCS): keeping the engine at peak efficiency under all driving loads. Simulink models, results and 3D demonstrator"
 type: software
 authors:
   - given-names: Bilal

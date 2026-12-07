@@ -2,7 +2,7 @@
 
 # Regenerative Clutch System (RCS)
 
-**A clutch that turns slip and braking energy into electricity instead of heat. Simulink models, simulation results and an interactive 3D demonstrator, published by one of its named inventors.**
+**Keeps the engine in its optimum efficiency zone under all driving loads, while minimising powertrain parasitic drag in a compact design. Simulink models, simulation results and an interactive 3D demonstrator, published by one of its named inventors.**
 
 [![Patent](https://img.shields.io/badge/Indian%20Patent-No.%20602752-FF9933)](#patent)
 [![MATLAB](https://img.shields.io/badge/MATLAB%20%2F%20Simulink-R2018a%2B-0076A8)](#simulink-models)
@@ -17,6 +17,18 @@
 ---
 
 ## The idea
+
+An engine is efficient only in a narrow band of speed and load, but driving demands constantly change: pulling away, cruising, climbing, coasting, braking. In a conventional drivetrain the engine is forced to follow those changes, so it spends much of its time **outside its efficiency zone**. The clutch, gearbox and their losses add **parasitic drag** on top.
+
+The RCS was invented to break that link, with three design goals:
+
+| Goal | How the RCS meets it |
+|---|---|
+| **Engine always in its optimum efficiency zone** | The clutch absorbs the difference between what the engine delivers and what the wheels need, so the engine can hold its best operating point under any driving load. Surplus power is stored as electricity; shortfalls are made up electrically. |
+| **Minimal parasitic drag** | Torque is transmitted electromagnetically instead of through friction, and the engine is decoupled and stopped when it isn't needed (coasting, regenerative braking, EV mode). |
+| **Compact design** | One electromagnetic unit in the clutch position does the job of clutch, generator, regenerative brake and traction motor. |
+
+### How it does it
 
 In a conventional car, every time the clutch slips (moving off, changing gear, creeping in traffic) the speed difference between engine and gearbox is ground away as **heat** in the friction plates. Braking wastes even more energy, in the brake discs.
 
@@ -107,7 +119,7 @@ python tools/slx_inspect.py diff      models/.../ConventionalVehicle.slx \
 
 Charts summarising the RCS simulation runs ([`results/`](results/)). Values below are as labelled on the charts.
 
-**Over a clutch cycle.** The clutch is released and re-engaged over about 13 s while load stays at 93 %:
+**Over a clutch cycle.** The clutch is released and re-engaged over about 13 s. Engine load stays at 93 % and fuel flow stays constant throughout: the engine holds its operating point while the clutch absorbs the variation, which is the core design goal.
 
 | | |
 |:---:|:---:|
