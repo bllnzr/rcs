@@ -18,40 +18,17 @@
 
 ## The idea
 
-An engine is efficient only in a narrow band of speed and load, but driving demands constantly change: pulling away, cruising, climbing, coasting, braking. In a conventional drivetrain the engine is forced to follow those changes, so it spends much of its time **outside its efficiency zone**. The clutch, gearbox and their losses add **parasitic drag** on top.
+An engine is efficient only in a narrow band of speed and load, but driving demands constantly change: pulling away, cruising, climbing, coasting, braking. In a conventional drivetrain the engine is forced to follow those changes, so it spends much of its time **outside its efficiency zone**. Conventional hybrid solutions add **parasitic drag** on top.
 
-The RCS was invented to break that link, with three design goals:
+The RCS was invented to break that link, with these design goals:
 
 | Goal | How the RCS meets it |
 |---|---|
 | **Engine always in its optimum efficiency zone** | The clutch absorbs the difference between what the engine delivers and what the wheels need, so the engine can hold its best operating point under any driving load. Surplus power is stored as electricity; shortfalls are made up electrically. |
-| **Minimal parasitic drag** | Torque is transmitted electromagnetically instead of through friction, and the engine is decoupled and stopped when it isn't needed (coasting, regenerative braking, EV mode). |
+| **Engine downsizing (EV first design)** | Designed to deliver sustained mechanial poser under different driving loads by using battery and engine at the same time. Retains optimal efficiency in plug-in mode. |
+| **Minimal parasitic drag** | Designed for direct power delivery where possible |
 | **Compact design** | One electromagnetic unit in the clutch position does the job of clutch, generator, regenerative brake and traction motor. |
 
-### How it does it
-
-In a conventional car, every time the clutch slips (moving off, changing gear, creeping in traffic) the speed difference between engine and gearbox is ground away as **heat** in the friction plates. Braking wastes even more energy, in the brake discs.
-
-The **Regenerative Clutch System** replaces friction with an **electromagnetic coupling**. A winding turns with the engine's crankshaft; a casing turns with the transmission. Drawing current from the winding creates an opposing field, and that field transmits torque to the casing. So the clutch still couples engine to wheels, but **the slip power becomes electrical energy** that charges a battery. The same hardware also provides regenerative braking and an electric drive mode for an otherwise conventional powertrain.
-
-```mermaid
-flowchart LR
-    ENG[Engine<br/>crankshaft] --- W((Winding))
-    W <-. electromagnetic<br/>torque T .-> C((Casing))
-    C --- GB[Transmission] --- WH[Wheels]
-    W <== current ==> B[(Battery)]
-```
-
-| Mode | What the RCS does |
-|---|---|
-| **Engage / pull away** | Current is drawn from the winding; the opposing field applies torque *T* on the casing. Whatever torque can't yet overcome vehicle inertia and resistive forces is sent to the **battery** rather than lost as heat. |
-| **Coast** | A very small current is drawn, so the casing exerts just enough torque on the winding to keep the crank turning at idle. |
-| **Regenerative braking** | The winding is mechanically locked and current is drawn, creating a resistive torque on the casing that slows the car and charges the battery. The engine is stopped. |
-| **EV mode** | The engine switches off; crankshaft and winding are locked, and current flows back from the battery to **drive** the wheels electrically. |
-
-See [docs/how-it-works.md](docs/how-it-works.md) for the power flow in each mode.
-
----
 
 ## What's in this repository
 
