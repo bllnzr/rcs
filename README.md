@@ -2,7 +2,7 @@
 
 # Regenerative Clutch System (RCS)
 
-**A clutch that turns slip and braking energy into electricity instead of heat. Simulink models, simulation results and an interactive 3D demonstrator.**
+**A clutch that turns slip and braking energy into electricity instead of heat. Simulink models, simulation results and an interactive 3D demonstrator, published by one of its named inventors.**
 
 [![Patent](https://img.shields.io/badge/Indian%20Patent-No.%20602752-FF9933)](#patent)
 [![MATLAB](https://img.shields.io/badge/MATLAB%20%2F%20Simulink-R2018a%2B-0076A8)](#simulink-models)
@@ -147,6 +147,7 @@ A Unity application, built on the Simulink results, that lets you drive the RCS-
 | Filed | 9 July 2019 |
 | Granted | 16 September 2026 |
 | Patentee | Amity University |
+| Named inventor | Bilal Nazeer (author of this repository) |
 | Term | 20 years from 9 July 2019 |
 
 Records are searchable on the [Indian Patent Office public search](https://iprsearch.ipindia.gov.in/PublicSearch/).
