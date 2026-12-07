@@ -25,7 +25,7 @@ The RCS was invented to break that link, with these design goals:
 | Goal | How the RCS meets it |
 |---|---|
 | **Engine always in its optimum efficiency zone** | The clutch absorbs the difference between what the engine delivers and what the wheels need, so the engine can hold its best operating point under any driving load. Surplus power is stored as electricity; shortfalls are made up electrically. |
-| **Engine downsizing (EV first design)** | Designed to deliver sustained mechanial poser under different driving loads by using battery and engine at the same time. Retains optimal efficiency in plug-in mode. |
+| **Engine downsizing (EV first design)** | Designed to deliver sustained mechanical power under different driving loads by smartly using the battery and engine at the same time. Retains optimal efficiency in plug-in mode. |
 | **Minimal parasitic drag** | Designed for direct power delivery where possible |
 | **Compact design** | One electromagnetic unit in the clutch position does the job of clutch, generator, regenerative brake and traction motor. |
 
